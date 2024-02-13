@@ -1,0 +1,1 @@
+Duty Cycle - percentage of time the pin is ON during the cycle
